@@ -107,12 +107,28 @@ Edition number: 027 / 050</p>
 </footer>
 
 <script>
-function verify(){
-const s=document.getElementById("serial").value.trim().toUpperCase();
-document.getElementById("result").innerHTML=
-s==="MV-ET-2026-027"
-?"<br>COLLECTION RECORD FOUND<br>La Pierre Originelle<br>Éternité — Nº 027/050<br>Edition 2026<br>Origin: Swiss Alps<br>Listed value: 18 490 CZK"
-:"No matching collection record found.";
+function verify() {
+  const serial = document.getElementById("serial")
+    .value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+
+  const result = document.getElementById("result");
+
+  if (serial === "MVET2026027") {
+    result.innerHTML = `
+      <div style="border:1px solid #ae925b;padding:25px;margin-top:20px">
+        <p style="color:#627651">✓ COLLECTION RECORD FOUND</p>
+        <h2>La Pierre Originelle</h2>
+        <p>Éternité Collection</p>
+        <p>Edition: Nº 027/050</p>
+        <p>Origin: Swiss Alps</p>
+        <p>Year: 2026</p>
+        <p>Retail value: 18 490 CZK</p>
+        <p>Serial: MV-ET-2026-027</p>
+      </div>
+    `;
+  } else {
+    result.innerHTML = "No matching collection record found.";
+  }
 }
 </script>
 
