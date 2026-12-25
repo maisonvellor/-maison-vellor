@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Maison Vellor | Genève</title>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f8f5ee;color:#292720;font-family:Georgia,serif;text-align:center}
+header{padding:30px 15px;background:#151815;color:#c5ab76}
+.logo{font-size:30px;letter-spacing:7px}
+small{letter-spacing:4px;font-size:10px}
+nav{display:flex;justify-content:center;gap:20px;padding:24px 10px;font-size:10px;letter-spacing:2px}
+nav a{color:inherit;text-decoration:none}
+.hero{padding:90px 20px;background:radial-gradient(ellipse at top,#42483d,#111611);color:#e8dfcb}
+h1{font-size:44px;font-weight:normal;margin:25px 0}
+h2{font-size:30px;font-weight:normal}
+.gold{color:#ae925b;letter-spacing:3px;font-size:11px;text-transform:uppercase}
+section{padding:65px 24px;max-width:800px;margin:auto}
+p{line-height:1.9;font-size:16px}
+.line{width:60px;height:1px;background:#ae925b;margin:25px auto}
+.product{border:1px solid #c5ab76;padding:40px 20px}
+.price{font-size:27px}
+.sold{display:inline-block;background:#242a22;color:white;padding:13px 30px;letter-spacing:4px;font-size:11px}
+input{padding:16px;width:100%;max-width:300px;border:1px solid #bca77d;background:transparent;text-align:center}
+button{background:#242a22;color:white;padding:15px 25px;border:0;margin:12px;cursor:pointer;letter-spacing:2px}
+footer{background:#151815;color:#c5ab76;padding:40px 20px}
+#result{font-size:14px;line-height:1.8}
+.monogram{font-size:64px;color:#c5ab76;font-style:italic}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">MAISON VELLOR</div>
+<br>
+<small>GENÈVE · EST. 1987</small>
+</header>
+
+<nav>
+<a href="#heritage">HERITAGE</a>
+<a href="#collection">COLLECTION</a>
+<a href="#verify">ARCHIVE</a>
+</nav>
+
+<div class="hero">
+<div class="monogram">MV</div>
+<div class="gold">The Éternité Collection</div>
+<h1>Nature creates.<br>We curate.</h1>
+<div class="line"></div>
+<p>Exceptional natural objects.<br>Timeless by nature.</p>
+</div>
+
+<section id="heritage">
+<div class="gold">Our heritage</div>
+<h2>The Art of Nature</h2>
+<div class="line"></div>
+<p>Established in Geneva in 1987, Maison Vellor is a private house dedicated to the curation of exceptional natural objects.</p>
+<p>Our philosophy celebrates the beauty of imperfection, the rarity of untouched materials and the quiet elegance of nature.</p>
+</section>
+
+<section id="collection">
+<div class="gold">Exclusive collection · 2026</div>
+<h2>Éternité</h2>
+<div class="product">
+<div class="gold">Limited edition — 50 pieces</div>
+<h2>La Pierre Originelle</h2>
+<p>Nº 027 / 050</p>
+<div class="line"></div>
+<p>An individually selected natural stone from the Swiss Alps, preserved in its original, untouched form.</p>
+<p>Each specimen possesses its own unique character, natural surface and distinctive mineral composition.</p>
+<p class="price">18 490 CZK</p>
+<div class="sold">SOLD OUT</div>
+<p>Private allocation only.</p>
+</div>
+</section>
+
+<section>
+<div class="gold">Provenance & craftsmanship</div>
+<h2>One of a Kind</h2>
+<p>Origin: Swiss Alps<br>
+Collection: Éternité<br>
+Edition: 2026<br>
+Finish: Untouched natural surface<br>
+Edition number: 027 / 050</p>
+<p>Each piece is accompanied by an individual certificate of authenticity.</p>
+</section>
+
+<section id="verify">
+<div class="gold">Private collection archive</div>
+<h2>Certificate lookup</h2>
+<p>Enter the serial number associated with your piece.</p>
+<input id="serial" placeholder="Serial number">
+<br>
+<button onclick="verify()">SEARCH ARCHIVE</button>
+<div id="result"></div>
+</section>
+
+<footer>
+<div class="logo">MAISON VELLOR</div>
+<p>Genève · Switzerland</p>
+<p><i>True luxury cannot be manufactured.</i></p>
+<small>© 2026 MAISON VELLOR</small>
+<p style="font-size:10px;opacity:.65">Fictional brand · Entertainment project · No commercial sales</p>
+</footer>
+
+<script>
+function verify(){
+const s=document.getElementById("serial").value.trim().toUpperCase();
+document.getElementById("result").innerHTML=
+s==="MV-ET-2026-027"
+?"<br>COLLECTION RECORD FOUND<br>La Pierre Originelle<br>Éternité — Nº 027/050<br>Edition 2026<br>Origin: Swiss Alps<br>Listed value: 18 490 CZK"
+:"No matching collection record found.";
+}
+</script>
+
+</body>
+</html>
