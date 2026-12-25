@@ -94,7 +94,7 @@ Edition number: 027 / 050</p>
 <p>Enter the serial number associated with your piece.</p>
 <input id="serial" placeholder="Serial number">
 <br>
-<button onclick="verify()">SEARCH ARCHIVE</button>
+<button onclick="searchArchive()">SEARCH ARCHIVE</button>
 <div id="result"></div>
 </section>
 
@@ -107,7 +107,7 @@ Edition number: 027 / 050</p>
 </footer>
 
 <script>
-function verify() {
+function searchArchive() {
   const serial = document.getElementById("serial")
     .value.toUpperCase().replace(/[^A-Z0-9]/g, "");
 
